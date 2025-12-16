@@ -1,0 +1,5 @@
+nano palindrome.sh
+Press Ctrl + O, then Enter to save script
+Press Ctrl + X to exit
+chmod +x palindrome.sh
+./palindrome.sh
